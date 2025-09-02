@@ -1,0 +1,8 @@
+html { scroll-behavior: smooth; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; }
+h2 { color: #2c3e50; font-weight: 600; }
+footer { background: linear-gradient(90deg, #2c3e50, #34495e); }
+footer a:hover { text-decoration: underline; }
+.hover-scale { transition: transform 0.3s ease; }
+.hover-scale:hover { transform: scale(1.05); }
+.decor { opacity: 0.15; position: absolute; z-index: -1; }
